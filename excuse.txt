@@ -1,0 +1,1 @@
+It works on my machine — the one machine where the cache was warm, the timezone was UTC, and nobody had clicked the button twice.
